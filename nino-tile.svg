@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nino, agente de vendas Nérus">
+  <rect width="64" height="64" rx="14" fill="#f3f2f2"></rect>
+  <path d="M35 15l8-10" stroke="#201e1d" stroke-width="5" stroke-linecap="round"></path>
+  <circle cx="44" cy="4" r="4.2" fill="#201e1d"></circle>
+  <rect x="1" y="31" width="5.5" height="13" rx="2.75" fill="#004961"></rect>
+  <rect x="57.5" y="31" width="5.5" height="13" rx="2.75" fill="#004961"></rect>
+  <rect x="6" y="14" width="52" height="46" rx="16" fill="#0088b0"></rect>
+  <rect x="12" y="25" width="40" height="24" rx="12" fill="#f3f2f2"></rect>
+  <circle cx="24" cy="37" r="6.2" fill="#201e1d"></circle>
+  <circle cx="40" cy="37" r="6.2" fill="#201e1d"></circle>
+  <circle cx="26.4" cy="34.6" r="2" fill="#f3f2f2"></circle>
+  <circle cx="42.4" cy="34.6" r="2" fill="#f3f2f2"></circle>
+  <rect x="25" y="53" width="14" height="3.6" rx="1.8" fill="#004961"></rect>
+</svg>
